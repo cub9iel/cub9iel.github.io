@@ -1,0 +1,959 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>七天探x极品一字马_七天探x极品一字马课程_七天探x极品一字马训练营</title>
+<meta name="description" content="七天探x极品一字马是一套面向零基础与进阶学员的柔韧训练营，用七天循序渐进的分阶段课程，系统讲解一字马拉伸方法、安全要点与日常保持方案，帮助学员科学提升柔韧性。">
+<meta name="keywords" content="七天探x极品一字马,七天探x极品一字马课程,七天探x极品一字马训练营">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-deep:#14503f;
+  --brand-soft:#e6f2ee;
+  --accent:#d98324;
+  --accent-soft:#fbeee0;
+  --ink:#182b26;
+  --ink-2:#3e5650;
+  --line:#d5e3de;
+  --bg:#f6faf8;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,80,63,.10);
+  --shadow-lg:0 18px 50px rgba(20,80,63,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px;}
+h1,h2,h3{line-height:1.35;letter-spacing:.2px;}
+h2{font-size:clamp(1.45rem,3vw,2.05rem);color:var(--brand-deep);}
+h3{font-size:clamp(1.05rem,2vw,1.28rem);color:var(--ink);}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;
+  color:var(--accent);font-weight:700;margin-bottom:.5rem;
+}
+.lead{color:var(--ink-2);font-size:1.02rem;}
+.section{padding:clamp(48px,7vw,88px) 0;}
+.section-head{max-width:760px;margin-bottom:2.2rem;}
+.section-head p{margin-top:.6rem;color:var(--ink-2);}
+
+/* 顶部信息条 */
+.topbar{
+  background:var(--brand-deep);color:#dcefe9;font-size:.8rem;
+  padding:.45rem 0;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+.topbar span{opacity:.9;}
+
+/* 导航 */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:66px;}
+.logo{
+  font-weight:800;font-size:1.12rem;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.55rem;letter-spacing:.5px;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  flex:0 0 auto;
+}
+.nav-links{display:flex;gap:.35rem;align-items:center;}
+.nav-links a{
+  font-size:.92rem;padding:.45rem .7rem;border-radius:10px;
+  color:var(--ink-2);transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);outline:none;}
+.nav-cta{
+  background:var(--brand);color:#fff;border-radius:999px;
+  padding:.5rem 1.1rem;font-size:.9rem;font-weight:600;
+  transition:background .2s,transform .2s;
+  border:none;cursor:pointer;
+}
+.nav-cta:hover{background:var(--brand-deep);transform:translateY(-1px);}
+.burger{
+  display:none;width:44px;height:44px;border-radius:12px;
+  border:1px solid var(--line);background:#fff;cursor:pointer;
+  align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--brand-deep);transition:.25s;}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eaf5f1 0%,#f6faf8 55%,#fdf6ee 100%);
+  padding:clamp(44px,7vw,92px) 0 clamp(40px,6vw,80px);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:center;}
+.hero h1{
+  font-size:clamp(1.75rem,4.4vw,2.9rem);
+  color:var(--brand-deep);margin-bottom:1rem;font-weight:800;
+}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(transparent 62%,var(--accent-soft) 62%);
+  padding:0 .12em;
+}
+.hero p.lead{margin-bottom:1.6rem;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border-radius:999px;padding:.72rem 1.5rem;font-weight:600;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:var(--shadow-lg);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft);}
+.hero-figure{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow-lg);}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-badge{
+  position:absolute;left:16px;bottom:16px;
+  background:rgba(255,255,255,.94);border-radius:14px;padding:.6rem .9rem;
+  font-size:.8rem;color:var(--brand-deep);font-weight:600;
+  box-shadow:var(--shadow);backdrop-filter:blur(6px);
+}
+.hero-stats{display:flex;gap:1.8rem;margin-top:1.8rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2;}
+.hero-stats div span{font-size:.82rem;color:var(--ink-2);}
+
+/* 数据条 */
+.strip{background:var(--brand-deep);color:#e5f3ee;padding:1.1rem 0;}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+.strip strong{display:block;font-size:1.35rem;color:#fff;}
+.strip span{font-size:.8rem;opacity:.8;}
+
+/* 卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;gap:.6rem;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd8cf;}
+.card h3{margin-top:.2rem;}
+.card p{color:var(--ink-2);font-size:.94rem;}
+.card .tag{
+  align-self:flex-start;font-size:.72rem;font-weight:700;letter-spacing:.08em;
+  color:var(--brand);background:var(--brand-soft);padding:.2rem .6rem;border-radius:999px;
+}
+.card .num{
+  font-size:1.6rem;font-weight:800;color:var(--accent);line-height:1;
+}
+.card-img{border-radius:12px;overflow:hidden;margin-bottom:.4rem;}
+.card-img img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s;}
+.card:hover .card-img img{transform:scale(1.05);}
+
+/* 课程流程 */
+.timeline{display:grid;grid-template-columns:repeat(7,1fr);gap:.5rem;margin-top:.5rem;}
+.day{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.85rem .55rem;text-align:center;transition:.25s;cursor:pointer;
+}
+.day strong{display:block;color:var(--brand);font-size:.95rem;}
+.day span{font-size:.74rem;color:var(--ink-2);display:block;margin-top:.2rem;line-height:1.4;}
+.day:hover,.day:focus-visible{background:var(--brand-soft);border-color:var(--brand);outline:none;}
+.day.active{background:var(--brand);border-color:var(--brand);}
+.day.active strong,.day.active span{color:#fff;}
+.day-detail{
+  margin-top:1.2rem;background:#fff;border:1px solid var(--line);
+  border-left:5px solid var(--accent);border-radius:12px;padding:1.2rem 1.4rem;
+  min-height:96px;
+}
+.day-detail h3{margin-bottom:.35rem;color:var(--brand-deep);}
+.day-detail p{color:var(--ink-2);font-size:.95rem;}
+
+/* 人物/导师 */
+.coach{display:grid;grid-template-columns:260px 1fr;gap:clamp(20px,4vw,44px);align-items:center;}
+.coach-photo{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+.coach-photo img{aspect-ratio:3/4;object-fit:cover;width:100%;}
+.coach-info h3{color:var(--brand-deep);margin-bottom:.2rem;}
+.coach-role{color:var(--accent);font-weight:700;font-size:.86rem;letter-spacing:.06em;margin-bottom:.8rem;}
+.coach-info p{color:var(--ink-2);margin-bottom:.9rem;}
+.mini-tags{display:flex;flex-wrap:wrap;gap:.45rem;}
+.mini-tags span{
+  font-size:.78rem;background:var(--brand-soft);color:var(--brand-deep);
+  padding:.25rem .65rem;border-radius:999px;
+}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;cursor:pointer;color:var(--ink-2);
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem;}
+.search-row input{
+  flex:1 1 240px;border:1px solid var(--line);border-radius:12px;
+  padding:.65rem .9rem;font-size:.94rem;color:var(--ink);background:#fff;
+  outline:none;transition:border-color .2s,box-shadow .2s;
+}
+.search-row input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,92,.14);}
+.search-row button{border:none;border-radius:12px;padding:.65rem 1.2rem;background:var(--brand);color:#fff;font-weight:600;cursor:pointer;}
+.search-row button:hover{background:var(--brand-deep);}
+.empty{color:var(--ink-2);font-size:.92rem;padding:1rem 0;display:none;}
+
+/* 评价 */
+.quote-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;display:flex;flex-direction:column;gap:.85rem;transition:.25s;}
+.quote-card:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.quote-card .stars{color:var(--accent);letter-spacing:2px;font-size:.9rem;}
+.quote-card p{color:var(--ink-2);font-size:.95rem;flex:1;}
+.quote-meta{display:flex;align-items:center;gap:.6rem;}
+.avatar{
+  width:38px;height:38px;border-radius:50%;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:flex;align-items:center;justify-content:center;font-size:.85rem;font-weight:700;
+}
+.quote-meta b{font-size:.9rem;display:block;}
+.quote-meta small{color:var(--ink-2);font-size:.78rem;}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  transition:background .2s;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:1.1rem;line-height:1;}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;}
+.faq-a p{padding:0 1.2rem 1.05rem;color:var(--ink-2);font-size:.93rem;}
+
+/* 订阅 & 页脚 */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 70%,#2b8a71);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:#dcf0ea;margin:.6rem 0 1.2rem;font-size:.95rem;}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.sub-form input{
+  flex:1 1 180px;padding:.7rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.92rem;outline:none;
+}
+.sub-form input::placeholder{color:rgba(255,255,255,.72);}
+.sub-form input:focus{border-color:#fff;background:rgba(255,255,255,.22);}
+.sub-form button{
+  border:none;border-radius:12px;background:var(--accent);color:#fff;
+  padding:.7rem 1.3rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.sub-form button:hover{background:#c0741d;}
+.sub-note{font-size:.78rem;color:#cbe7df;margin-top:.6rem;}
+.form-msg{font-size:.85rem;margin-top:.5rem;color:#ffe3bd;min-height:1.2em;}
+
+footer.site{background:#11362c;color:#bcd6cd;padding:3rem 0 1.5rem;margin-top:clamp(40px,6vw,72px);}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+.foot-grid h3{color:#fff;font-size:.98rem;margin-bottom:.8rem;}
+.foot-grid p,.foot-grid li{font-size:.86rem;line-height:2;color:#b0cdc3;}
+.foot-grid a:hover{color:#fff;text-decoration:underline;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.8rem;color:#8fb3a9;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* 悬浮按钮 */
+.float-bar{position:fixed;right:18px;bottom:22px;display:flex;flex-direction:column;gap:.6rem;z-index:70;}
+.fbtn{
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:#fff;box-shadow:var(--shadow);color:var(--brand-deep);
+  font-size:1.05rem;display:flex;align-items:center;justify-content:center;
+  transition:.2s;
+}
+.fbtn:hover{background:var(--brand);color:#fff;transform:translateY(-2px);}
+#toTop{opacity:0;pointer-events:none;transition:opacity .3s,transform .2s;}
+#toTop.show{opacity:1;pointer-events:auto;}
+.like-btn.active{background:var(--accent);color:#fff;}
+.save-btn.active{background:var(--brand);color:#fff;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:.3s;z-index:99;white-space:nowrap;max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 模态 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,42,35,.55);
+  display:none;align-items:center;justify-content:center;padding:20px;z-index:100;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:var(--shadow-lg);position:relative;
+  max-height:86vh;overflow:auto;
+}
+.modal h3{color:var(--brand-deep);margin-bottom:.6rem;}
+.modal p{color:var(--ink-2);font-size:.93rem;margin-bottom:.8rem;}
+.modal textarea{
+  width:100%;min-height:96px;border:1px solid var(--line);border-radius:12px;
+  padding:.7rem;font-family:inherit;font-size:.92rem;resize:vertical;outline:none;
+}
+.modal textarea:focus{border-color:var(--brand);}
+.modal-close{
+  position:absolute;right:12px;top:10px;border:none;background:none;
+  font-size:1.4rem;cursor:pointer;color:var(--ink-2);line-height:1;
+}
+.modal .btn{margin-top:.9rem;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .timeline{grid-template-columns:repeat(4,1fr);}
+  .strip .wrap{grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .cta-band{grid-template-columns:1fr;}
+  .coach{grid-template-columns:200px 1fr;}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;top:66px;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.8rem 20px 1.2rem;
+    gap:.2rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.65rem .5rem;}
+  .nav-cta{display:none;}
+  .burger{display:flex;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .timeline{grid-template-columns:repeat(2,1fr);}
+  .coach{grid-template-columns:1fr;}
+  .coach-photo{max-width:280px;}
+  .hero-stats{gap:1.2rem;}
+  .topbar .wrap{justify-content:center;text-align:center;}
+  .foot-bottom{justify-content:center;text-align:center;}
+}
+@media (max-width:420px){
+  .timeline{grid-template-columns:1fr 1fr;}
+  .strip strong{font-size:1.15rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>柔韧训练营 · 分阶段课程 · 七天循序进阶</span>
+    <span>2026 冬季班 报名中 · 线上直播 + 回放</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="#top" class="logo"><span class="dot"></span>七天探x极品一字马</a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#intro">课程介绍</a>
+      <a href="#plan">七天安排</a>
+      <a href="#coach">导师团队</a>
+      <a href="#reviews">学员反馈</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">报名咨询</a>
+    </nav>
+    <button class="nav-cta" data-scroll="#join">立即咨询</button>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">七天柔韧进阶 · 一字马专项</span>
+        <h1>七天探x极品一字马：用一周时间，把柔韧训练练成<em>可执行的习惯</em></h1>
+        <p class="lead">七天探x极品一字马把一字马拆成可量化的七天任务：热身、髋部打开、腿后链延展、核心稳定与收束放松，每天一个重点，配合直播纠错与回放复盘，让零基础学员也能按节奏推进，不盲目硬拉。</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" data-scroll="#plan">查看七天安排</button>
+          <button class="btn btn-ghost" data-scroll="#join">预约课程顾问</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>7 天</strong><span>分阶段任务</span></div>
+          <div><strong>21 个</strong><span>核心动作拆解</span></div>
+          <div><strong>1 对 1</strong><span>动作纠正反馈</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1000&q=70" alt="七天探x极品一字马训练营中的垫上拉伸练习场景" loading="eager" width="1000" height="750">
+        <figcaption class="hero-badge">七天探x极品一字马 · 循序渐进不硬拉</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="wrap">
+      <div><strong>7 天</strong><span>每日 25 分钟主课</span></div>
+      <div><strong>3 阶段</strong><span>适应 / 打开 / 稳定</span></div>
+      <div><strong>12 组</strong><span>配套拉伸序列</span></div>
+      <div><strong>全程</strong><span>回放可复盘</span></div>
+    </div>
+  </div>
+
+  <!-- 课程介绍 -->
+  <section class="section" id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">课程介绍</span>
+        <h2>七天探x极品一字马，练的是什么</h2>
+        <p class="lead">很多人卡在一字马，并不是「不够努力」，而是没有按身体的实际反馈安排强度。七天探x极品一字马把七天切成适应、打开、稳定三个段落，用节律代替蛮力。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">第 1—2 天</span>
+          <h3>身体适应，先建立感知</h3>
+          <p>从呼吸、骨盆位置与髋关节活动度开始，先判断自己的柔韧短板在哪里。七天探x极品一字马在第 1—2 天不追求幅度，而是让身体记住正确的发力顺序，避免后续训练中膝盖与腰部代偿。</p>
+        </article>
+        <article class="card">
+          <span class="tag">第 3—5 天</span>
+          <h3>分向打开，逐段推进</h3>
+          <p>把一字马拆成前侧与旁侧两条路径，分别安排腿后链延展、髋内收放松与大腿前侧打开。每天一个主方向，辅以针对性辅助动作，让七天探x极品一字马的训练节奏始终处在可控范围内。</p>
+        </article>
+        <article class="card">
+          <span class="tag">第 6—7 天</span>
+          <h3>收束稳定，形成习惯</h3>
+          <p>最后两天以整合为主：把前五天积累的活动度组合进完整的落地练习，并给出结营后的维持方案。七天探x极品一字马强调「练完还要会保持」，结营不是终点，而是长期柔韧习惯的起点。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 七天安排 -->
+  <section class="section" id="plan" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">七天安排</span>
+        <h2>点击查看每天的训练重点</h2>
+        <p class="lead">七天探x极品一字马的每日主课约 25 分钟，另配 5 分钟收尾放松。选择下方任意一天，查看当天的训练目标与注意事项。</p>
+      </div>
+      <div class="timeline" id="timeline" role="tablist" aria-label="七天课程安排"></div>
+      <div class="day-detail" id="dayDetail" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- 导师团队 -->
+  <section class="section" id="coach">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">导师团队</span>
+        <h2>把动作讲清楚，比喊口号更重要</h2>
+        <p class="lead">七天探x极品一字马的带练团队以动作细节讲解见长，擅长用不同强度的替代方案，照顾基础不同的学员。</p>
+      </div>
+      <div class="coach">
+        <figure class="coach-photo">
+          <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=600&q=70" alt="七天探x极品一字马柔韧课程带练导师在垫上示范动作" loading="lazy" width="600" height="800">
+        </figure>
+        <div class="coach-info">
+          <h3>林知遥 · 柔韧课程主带练</h3>
+          <div class="coach-role">七天探x极品一字马 课程主理人</div>
+          <p>长期从事柔韧与体态训练教学，习惯先讲清楚「为什么这样练」，再进入动作。在七天探x极品一字马中负责第 1—7 天的主课带练与动作纠错，尤其注重髋部与腿后链的安全推进。</p>
+          <p>课程采用「主带练 + 助教巡场」的方式，直播中会对常见错误进行即时提示；回放里也保留了替代动作，方便学员按自身情况选择强度。</p>
+          <div class="mini-tags">
+            <span>髋部打开</span><span>腿后链延展</span><span>动作纠错</span><span>替代方案</span><span>零基础友好</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 学员反馈 + 筛选 -->
+  <section class="section" id="reviews" style="background:#fff;border-top:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">学员反馈</span>
+        <h2>不同基础的学员，怎么练七天探x极品一字马</h2>
+        <p class="lead">按基础筛选学员反馈，或直接搜索关键词，看看与自己情况相近的人如何安排训练节奏。</p>
+      </div>
+      <div class="filters" id="filters">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="zero">零基础</button>
+        <button class="chip" data-filter="office">久坐上班族</button>
+        <button class="chip" data-filter="sport">有运动习惯</button>
+        <button class="chip" data-filter="return">复训学员</button>
+      </div>
+      <div class="search-row">
+        <input type="search" id="searchInput" placeholder="搜索学员反馈，例如：髋部、上班族、回放" aria-label="搜索学员反馈">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+      <div class="grid-2" id="reviewList"></div>
+      <p class="empty" id="emptyTip">没有匹配的反馈，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- 内容解析 -->
+  <section class="section" id="insight">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">训练解析</span>
+        <h2>关于一字马，七天探x极品一字马给出的几个判断</h2>
+        <p class="lead">训练方法之外，理解身体的反馈同样重要。以下几条是七天探x极品一字马在课程中反复强调的判断标准。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>疼不等于有效</h3>
+          <p>拉伸时的酸胀感与尖锐疼痛是两回事。七天探x极品一字马建议以「能正常呼吸、可缓慢退出」为强度上限，出现刺痛、麻感或关节不适时立即降低幅度。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>稳定比幅度优先</h3>
+          <p>能否在接近落地的位置保持骨盆中立、膝盖朝向正确，比一味下压更重要。七天探x极品一字马把稳定性训练穿插在每天的辅助动作里，避免只追求「看着像」。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>节奏比时长关键</h3>
+          <p>每天 25 分钟、连续七天的节律，比周末集中一次长时间硬拉更友好。七天探x极品一字马用短时高频的方式帮助身体逐步适应，也更容易坚持。</p>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>放松是训练的一部分</h3>
+          <p>拉伸后的收尾放松直接影响第二天的状态。七天探x极品一字马每天安排 5 分钟呼吸与腿部放松，帮助身体从紧张中回到平稳。</p>
+        </article>
+        <article class="card">
+          <span class="num">05</span>
+          <h3>替代动作不是降低要求</h3>
+          <p>不同基础的人需要不同入口。课程提供靠墙、垫高、辅助带等替代方案，目的是让动作在正确轨迹里完成，而不是简单地「少做一点」。</p>
+        </article>
+        <article class="card">
+          <span class="num">06</span>
+          <h3>结营后要会自己安排</h3>
+          <p>七天探x极品一字马在最后一天给出维持方案，包括每周频次、重点动作与自测方式，帮助学员离开课程后仍能独立判断与推进。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 互动区 -->
+  <section class="section" id="join" style="background:#fff;border-top:1px solid var(--line);">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>想练七天探x极品一字马，先从一次对话开始</h2>
+          <p>留下联系方式，课程顾问会结合你的基础与时间，给出七天探x极品一字马的入门建议与班期安排。也可以直接收藏本页，随时回来查看训练要点。</p>
+          <div class="sub-form">
+            <input type="text" id="subInput" placeholder="输入手机号或常用邮箱" aria-label="联系方式">
+            <button id="subBtn" type="button">提交咨询</button>
+          </div>
+          <div class="form-msg" id="formMsg"></div>
+          <p class="sub-note">提交仅用于课程咨询，不会用于其他用途。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap;">
+          <button class="fbtn like-btn" id="likeBtn" aria-pressed="false" aria-label="点赞本页">👍</button>
+          <button class="fbtn save-btn" id="saveBtn" aria-pressed="false" aria-label="收藏本页">☆</button>
+          <button class="fbtn" id="copyBtn" aria-label="复制本页链接">🔗</button>
+          <button class="fbtn" id="reportBtn" aria-label="反馈问题">!</button>
+        </div>
+      </div>
+      <p style="margin-top:.9rem;font-size:.82rem;color:var(--ink-2);" id="likeText">已有 <b id="likeCount">1286</b> 人标记了七天探x极品一字马</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>报名前你可能想确认的事</h2>
+        <p class="lead">关于七天探x极品一字马的强度、设备与安排，以下是最常被问到的问题。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">完全没有基础，能跟上七天探x极品一字马吗？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>可以。课程在第 1—2 天单独设置适应段，并提供靠墙、垫高与辅助带等替代方案。带练会同时说明标准做法与降阶做法，按自己能稳定完成的版本练习即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每天需要投入多长时间？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>主课约 25 分钟，收尾放松约 5 分钟。若当天时间紧张，可先完成主课中的核心动作，再补放松部分，但不建议连续多天跳过放松环节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">需要准备哪些器材？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>一张瑜伽垫、一条伸展带或毛巾、两个软垫即可。墙面与椅背可作为辅助支撑，不需要复杂的器械。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">直播跟不上怎么办？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>每节主课都提供回放，回放中保留了替代动作与重点提示，可在当周内自行安排时间补练。遇到动作疑问可在答疑区留言。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">七天结束后如何保持？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>结营日会给出维持方案：每周两到三次针对性练习，配合日常活动度维护。七天探x极品一字马更看重训练习惯的延续，而不是一次性的极限幅度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">身体有旧伤可以参加吗？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>建议先咨询医生或康复专业人士，再决定是否参加。课程会提示常见风险点，但不能替代专业医疗建议，训练中出现不适应立即停止。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>七天探x极品一字马</h3>
+        <p>七天探x极品一字马是一套面向零基础与进阶学员的柔韧训练营，以分阶段任务帮助学员科学提升柔韧性，重视动作质量与安全边界。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">课程介绍</a></li>
+          <li><a href="#plan">七天安排</a></li>
+          <li><a href="#coach">导师团队</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解更多</h3>
+        <ul>
+          <li><a href="#reviews">学员反馈</a></li>
+          <li><a href="#insight">训练解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与咨询</h3>
+        <ul>
+          <li><a href="#join">预约课程顾问</a></li>
+          <li>线上直播 + 回放</li>
+          <li>2026 冬季班报名中</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 七天探x极品一字马训练营 · 内容仅供训练参考</span>
+      <span>柔韧训练请量力而行，如有不适请及时停止</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-bar">
+  <button class="fbtn" id="toTop" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">反馈问题</h3>
+    <p id="modalDesc">如果页面对七天探x极品一字马的描述有需要修正的地方，欢迎留下你的意见。</p>
+    <textarea id="modalText" placeholder="请填写你的反馈内容"></textarea>
+    <button class="btn btn-primary" id="modalSubmit" type="button">提交反馈</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航 */
+  var burger=document.getElementById('burger');
+  var navLinks=document.getElementById('navLinks');
+  burger.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 平滑滚动 */
+  document.querySelectorAll('[data-scroll]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var t=document.querySelector(btn.getAttribute('data-scroll'));
+      if(t){t.scrollIntoView({behavior:'smooth',block:'start'});}
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 七天安排数据 */
+  var days=[
+    {d:'第 1 天',t:'呼吸与骨盆感知',c:'建立训练前的身体感知。通过呼吸配合与骨盆中立位练习，找到髋部发力的起点，为后续拉开做准备。当天不追求幅度，重点是动作稳定与呼吸顺畅。'},
+    {d:'第 2 天',t:'髋部活动度评估',c:'用几组简单测试判断自己的柔韧短板：是腿后链紧、髋内收紧，还是大腿前侧受限。评估结果会决定后续几天替代动作的选择。'},
+    {d:'第 3 天',t:'腿后链延展',c:'以坐姿与站姿的前屈变式为主，配合伸展带辅助，逐步延展腿后链。七天探x极品一字马提示：保持脊柱延展，不用弓背去换幅度。'},
+    {d:'第 4 天',t:'髋内收打开',c:'旁侧一字马的关键方向。通过侧向开合与辅助支撑，逐步提升髋内收的活动度，同时提醒膝盖朝向与脚掌位置，避免关节受力偏移。'},
+    {d:'第 5 天',t:'前侧与核心稳定',c:'大腿前侧打开配合核心稳定练习，让身体在更大活动范围内仍能保持控制。当天会加入短时静态保持，检验前四天的积累。'},
+    {d:'第 6 天',t:'整合练习',c:'把前五天的动作组合进完整序列，尝试在可控幅度内完成接近一字马的位置。带练会逐段提示退出方式，确保安全收势。'},
+    {d:'第 7 天',t:'收束与维持方案',c:'结营日以整合与放松为主，给出结营后的每周维持计划、自测方式与常见问题处理建议，让七天探x极品一字马的训练成果延续下去。'}
+  ];
+  var timeline=document.getElementById('timeline');
+  var dayDetail=document.getElementById('dayDetail');
+  days.forEach(function(item,i){
+    var b=document.createElement('button');
+    b.className='day'+(i===0?' active':'');
+    b.type='button';
+    b.setAttribute('role','tab');
+    b.setAttribute('aria-selected',i===0?'true':'false');
+    b.innerHTML='<strong>'+item.d+'</strong><span>'+item.t+'</span>';
+    b.addEventListener('click',function(){
+      timeline.querySelectorAll('.day').forEach(function(x){
+        x.classList.remove('active');x.setAttribute('aria-selected','false');
+      });
+      b.classList.add('active');b.setAttribute('aria-selected','true');
+      renderDetail(i);
+    });
+    timeline.appendChild(b);
+  });
+  function renderDetail(i){
+    dayDetail.innerHTML='<h3>'+days[i].d+' · '+days[i].t+'</h3><p>'+days[i].c+'</p>';
+  }
+  renderDetail(0);
+
+  /* 学员反馈数据 */
+  var reviews=[
+    {cat:'zero',name:'周若宁',role:'零基础学员',text:'以前自己拉总是弓背硬压，练到第三天开始明白要先稳住骨盆。七天探x极品一字马的替代动作很实用，靠墙版本让我第一次完整跟下来。',stars:'★★★★★'},
+    {cat:'office',name:'陈亦舟',role:'久坐上班族',text:'每天下班练 25 分钟，强度可以接受。最喜欢第 4 天的髋内收部分，久坐后的紧绷感缓解明显，回放也方便我在周末补课。',stars:'★★★★★'},
+    {cat:'sport',name:'许南舟',role:'有运动习惯',text:'有跑步基础但柔韧一直偏弱。七天探x极品一字马的第 5 天核心稳定练习让我意识到，光有幅度不够，能控住才算真的练到了。',stars:'★★★★☆'},
+    {cat:'return',name:'林澄',role:'复训学员',text:'第二次参加，这次把重点放在收尾放松上，第二天状态明显更好。结营给的维持方案我一直在用，每周两三次，节奏不累。',stars:'★★★★★'},
+    {cat:'zero',name:'苏念',role:'零基础学员',text:'最担心的是自己太硬跟不上，实际课程把强度分得很细。七天探x极品一字马强调不硬拉这一点，对新手真的很重要。',stars:'★★★★★'},
+    {cat:'office',name:'何嘉树',role:'久坐上班族',text:'通勤时间长，只能晚上练。回放保留了全部提示，跟着做不容易走神。七天下来最大的变化是知道怎么判断自己的极限了。',stars:'★★★★☆'},
+    {cat:'sport',name:'沈砚',role:'有运动习惯',text:'力量训练做得多，柔韧是短板。课程里对膝盖朝向的提醒很到位，避免了我以前那种只求落地的练法。',stars:'★★★★★'},
+    {cat:'return',name:'顾清和',role:'复训学员',text:'复训时更关注细节，带练对退出方式的讲解让我安心不少。七天探x极品一字马的节奏安排适合长期坚持，不会练完就废。',stars:'★★★★★'}
+  ];
+  var reviewList=document.getElementById('reviewList');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+  var searchTerm='';
+
+  function renderReviews(){
+    var html='';
+    var count=0;
+    reviews.forEach(function(r){
+      var matchCat=(currentFilter==='all'||r.cat===currentFilter);
+      var matchTerm=(!searchTerm||r.text.indexOf(searchTerm)>-1||r.name.indexOf(searchTerm)>-1||r.role.indexOf(searchTerm)>-1);
+      if(matchCat&&matchTerm){
+        count++;
+        html+='<article class="quote-card">'
+          +'<div class="stars" aria-label="评分">'+r.stars+'</div>'
+          +'<p>'+r.text+'</p>'
+          +'<div class="quote-meta"><span class="avatar">'+r.name.charAt(0)+'</span><span><b>'+r.name+'</b><small>'+r.role+'</small></span></div>'
+          +'</article>';
+      }
+    });
+    reviewList.innerHTML=html;
+    emptyTip.style.display=count?'none':'block';
+  }
+  renderReviews();
+
+  document.querySelectorAll('#filters .chip').forEach(function(chip){
+    chip.addEventListener('click',function(){
+      document.querySelectorAll('#filters .chip').forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.getAttribute('data-filter');
+      renderReviews();
+    });
+  });
+
+  var searchInput=document.getElementById('searchInput');
+  function doSearch(){
+    searchTerm=searchInput.value.trim();
+    renderReviews();
+    if(searchTerm){showToast(searchTerm?'已按“'+searchTerm+'”筛选反馈':'已显示全部反馈');}
+  }
+  document.getElementById('searchBtn').addEventListener('click',doSearch);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();doSearch();}
+  });
+  searchInput.addEventListener('input',function(){
+    if(searchInput.value.trim()===''){searchTerm='';renderReviews();}
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var expanded=btn.getAttribute('aria-expanded')==='true';
+      var panel=btn.nextElementSibling;
+      if(expanded){
+        btn.setAttribute('aria-expanded','false');
+        panel.style.maxHeight='0px';
+      }else{
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight=panel.scrollHeight+'px';
+      }
+    });
+  });
+
+  /* 点赞/收藏 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeBtn.classList.toggle('active',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    var n=parseInt(likeCount.textContent,10)||0;
+    likeCount.textContent=liked?(n+1):(n-1);
+    showToast(liked?'感谢点赞，已记录你的关注':'已取消点赞');
+  });
+
+  var saveBtn=document.getElementById('saveBtn');
+  var saved=false;
+  saveBtn.addEventListener('click',function(){
+    saved=!saved;
+    saveBtn.classList.toggle('active',saved);
+    saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+    saveBtn.textContent=saved?'★':'☆';
+    showToast(saved?'已收藏本页，方便回看七天安排':'已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    function fallbackCopy(){
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');}catch(err){}
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制');
+      }).catch(function(){
+        fallbackCopy();showToast('链接已复制');
+      });
+    }else{
+      fallbackCopy();showToast('链接已复制');
+    }
+  });
+
+  /* 反馈弹窗 */
+  var modalMask=document.getElementById('modalMask');
+  var modalText=document.getElementById('modalText');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalDesc=document.getElementById('modalDesc');
+
+  function openModal(title,desc,placeholder){
+    modalTitle.textContent=title;
+    modalDesc.textContent=desc;
+    modalText.value='';
+    modalText.placeholder=placeholder||'请填写内容';
+    modalMask.classList.add('show');
+    modalText.focus();
+  }
+  function closeModal(){modalMask.classList.remove('show');}
+
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    openModal('反馈问题','如果页面对七天探x极品一字马的描述有需要修正的地方，欢迎留下你的意见。','例如：某段描述需要补充说明');
+  });
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  modalMask.addEventListener('click',function(e){if(e.target===modalMask){closeModal();}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modalMask.classList.contains('show')){closeModal();}});
+  document.getElementById('modalSubmit').addEventListener('click',function(){
+    var v=modalText.value.trim();
+    if(!v){showToast('请先填写反馈内容');return;}
+    closeModal();
+    showToast('反馈已提交，感谢你的建议');
+  });
+
+  /* 订阅表单 */
+  var subBtn=document.getElementById('subBtn');
+  var subInput=document.getElementById('subInput');
+  var formMsg=document.getElementById('formMsg');
+  subBtn.addEventListener('click',function(){
+    var v=subInput.value.trim();
+    if(!v){
+      formMsg.textContent='请先填写手机号或邮箱。';
+      return;
+    }
+    if(!/^[0-9+\-\s]{6,20}$/.test(v)&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      formMsg.textContent='请填写有效的手机号或邮箱。';
+      return;
+    }
+    formMsg.textContent='已收到，课程顾问会尽快与你联系。';
+    subInput.value='';
+    showToast('提交成功，请留意后续联系');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Brand",
+      "name":"七天探x极品一字马",
+      "description":"七天探x极品一字马是一套面向零基础与进阶学员的柔韧训练营，以七天分阶段课程帮助学员科学提升柔韧性。",
+      "slogan":"循序渐进，不硬拉"
+    },
+    {
+      "@type":"WebSite",
+      "name":"七天探x极品一字马",
+      "url":"https://www.example.com/",
+      "inLanguage":"zh-CN",
+      "description":"七天探x极品一字马官方页面，介绍七天课程安排、导师团队、训练解析与常见问题。"
+    },
+    {
+      "@type":"Course",
+      "name":"七天探x极品一字马训练营",
+      "description":"七天分阶段的柔韧训练营，每天约25分钟主课，包含髋部打开、腿后链延展与核心稳定练习。",
+      "provider":{
+        "@type":"Organization",
+        "name":"七天探x极品一字马训练营"
+      },
+      "timeRequired":"P7D",
+      "inLanguage":"zh-CN"
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
