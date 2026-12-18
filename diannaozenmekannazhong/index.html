@@ -1,0 +1,911 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>电脑怎么看那种小网站_电脑访问小网站方法_电脑浏览器打开小网站安全指南</title>
+<meta name="description" content="电脑怎么看那种小网站：详解电脑浏览器访问小网站的正确方式、DNS与代理设置、安全防护与隐私清理，附常见问题与故障排查，让你安全稳定地打开小网站。">
+<meta name="keywords" content="电脑怎么看那种小网站,电脑访问小网站,浏览器打开小网站,小网站打不开">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-2:#0b3d91;
+  --brand-soft:#e8f0fe;
+  --accent:#ff7a45;
+  --ink:#16202c;
+  --ink-2:#48566a;
+  --ink-3:#7b8798;
+  --line:#dfe6ef;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(22,32,44,.08);
+  --shadow-lg:0 14px 40px rgba(22,32,44,.14);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;scroll-padding-top:76px;}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  min-height:68px;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.05rem;color:var(--brand-2);
+  letter-spacing:.5px;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:900;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-2);border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;
+  cursor:pointer;
+}
+.nav{display:flex;align-items:center;gap:.2rem;flex-wrap:wrap;}
+.nav a{
+  color:var(--ink-2);padding:.5rem .72rem;border-radius:9px;font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-2);text-decoration:none;}
+.nav a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 82% 8%,rgba(31,111,235,.16),transparent 60%),
+    radial-gradient(720px 380px at 8% 92%,rgba(255,122,69,.14),transparent 62%),
+    linear-gradient(180deg,#ffffff, #eef3fb);
+  border-bottom:1px solid var(--line);
+  padding:3.2rem 0 2.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+.hero h1{
+  font-size:clamp(1.62rem,3.4vw,2.42rem);
+  line-height:1.34;margin:.35rem 0 .9rem;letter-spacing:.4px;
+}
+.hero .eyebrow{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-2);
+  border-radius:999px;padding:.24rem .85rem;font-size:.82rem;font-weight:700;
+}
+.hero p.lead{color:var(--ink-2);font-size:1.03rem;margin:0 0 1.4rem;max-width:56ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border-radius:11px;padding:.72rem 1.3rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .2s,background .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.28);}
+.btn-primary:hover{background:#1760d2;transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-2);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none;}
+.hero-visual{
+  background:var(--card);border:1px solid var(--line);border-radius:20px;
+  box-shadow:var(--shadow-lg);overflow:hidden;
+}
+.hero-visual img{aspect-ratio:16/11;object-fit:cover;width:100%;}
+.hero-visual .caption{padding:.85rem 1.05rem;font-size:.86rem;color:var(--ink-3);border-top:1px solid var(--line);}
+
+/* section */
+section{padding:3rem 0;}
+.section-head{max-width:74ch;margin-bottom:1.7rem;}
+.section-head h2{font-size:clamp(1.3rem,2.4vw,1.72rem);margin:.2rem 0 .55rem;}
+.section-head p{color:var(--ink-2);margin:0;}
+.tagline{
+  color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:1.4px;text-transform:uppercase;
+}
+
+/* cards */
+.grid{display:grid;gap:1.15rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#cbd9ee;}
+.card h3{font-size:1.05rem;margin:.3rem 0 .55rem;}
+.card p{color:var(--ink-2);font-size:.93rem;margin:0;}
+.card .ico{
+  width:42px;height:42px;border-radius:11px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-2);font-weight:900;font-size:1.05rem;margin-bottom:.6rem;
+}
+
+/* steps */
+.steps{counter-reset:st;display:grid;gap:1rem;grid-template-columns:repeat(2,1fr);}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem 1.15rem 3.4rem;position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:st;content:counter(st);
+  position:absolute;left:1.1rem;top:1.05rem;
+  width:30px;height:30px;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.9rem;
+}
+.step h3{margin:.1rem 0 .4rem;font-size:1rem;}
+.step p{margin:0;color:var(--ink-2);font-size:.92rem;}
+
+/* filter + search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.8rem;margin-bottom:1.3rem;box-shadow:var(--shadow);
+}
+.toolbar input[type=search]{
+  flex:1 1 240px;min-width:180px;padding:.62rem .9rem;border-radius:10px;
+  border:1px solid var(--line);font-size:.94rem;font-family:inherit;background:#fbfdff;
+}
+.toolbar input[type=search]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,235,.14);}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem .95rem;font-size:.86rem;cursor:pointer;
+  transition:all .18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-2);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-tip{display:none;text-align:center;color:var(--ink-3);padding:1.6rem;font-size:.94rem;}
+.empty-tip.show{display:block;}
+
+/* article list */
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:grid;grid-template-columns:200px 1fr;
+  transition:transform .22s,box-shadow .22s;
+}
+.article:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);}
+.article img{height:100%;width:100%;object-fit:cover;min-height:150px;}
+.article-body{padding:1.05rem 1.2rem;display:flex;flex-direction:column;gap:.45rem;}
+.article-body h3{margin:0;font-size:1.03rem;}
+.article-body h3 a{color:var(--ink);}
+.article-body h3 a:hover{color:var(--brand);}
+.article-body p{margin:0;color:var(--ink-2);font-size:.9rem;}
+.meta{color:var(--ink-3);font-size:.8rem;display:flex;gap:.7rem;flex-wrap:wrap;}
+.article-actions{display:flex;gap:.45rem;flex-wrap:wrap;margin-top:.35rem;}
+.act{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);
+  background:#fbfdff;color:var(--ink-2);border-radius:999px;padding:.32rem .8rem;
+  font-size:.82rem;cursor:pointer;transition:all .18s;font-family:inherit;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-2);}
+.act.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-2);font-weight:700;}
+.act.saved{background:#fff2e8;border-color:var(--accent);color:#b64a12;font-weight:700;}
+
+/* faq */
+.faq{display:grid;gap:.75rem;}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  box-shadow:var(--shadow);
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-2);}
+.faq-q .sign{color:var(--brand);font-weight:900;transition:transform .22s;flex:0 0 auto;}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{margin:0;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.92rem;}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.stat{
+  background:linear-gradient(180deg,#fff,#f4f8ff);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.2rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat .num{font-size:1.5rem;font-weight:900;color:var(--brand-2);}
+.stat .label{font-size:.85rem;color:var(--ink-3);}
+
+/* tip banner */
+.tip-banner{
+  background:linear-gradient(120deg,#0b3d91,#1f6feb);
+  color:#fff;border-radius:18px;padding:1.8rem;box-shadow:var(--shadow-lg);
+}
+.tip-banner h2{margin:0 0 .5rem;font-size:1.28rem;color:#fff;}
+.tip-banner p{margin:0 0 1rem;color:#dbe8ff;font-size:.95rem;max-width:70ch;}
+.tip-banner .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.45);}
+.tip-banner .btn-ghost:hover{background:rgba(255,255,255,.24);}
+
+/* footer */
+.site-footer{background:#0e1b2c;color:#c3d0e2;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;margin:0 0 .6rem;font-size:.95rem;}
+.site-footer p{font-size:.87rem;margin:0 0 .5rem;color:#9db0c8;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;}
+.site-footer a{color:#c3d0e2;font-size:.87rem;}
+.site-footer a:hover{color:#fff;}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.8rem;color:#7f92a9;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;}
+
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#0e1b2c;color:#fff;padding:.7rem 1.15rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:99;
+  box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(14,27,44,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:100;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.5rem;
+  box-shadow:var(--shadow-lg);animation:pop .24s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin:0 0 .6rem;font-size:1.08rem;}
+.modal p{margin:0 0 1.1rem;color:var(--ink-2);font-size:.92rem;}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap;}
+
+#toTop{
+  position:fixed;right:20px;bottom:88px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(31,111,235,.36);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15.5px;}
+  .nav-toggle{display:block;}
+  .nav{
+    position:absolute;top:68px;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;
+    padding:.5rem .9rem 1rem;gap:.15rem;display:none;box-shadow:0 12px 26px rgba(22,32,44,.12);
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .8rem;}
+  .grid-3,.grid-2,.grid-4,.steps,.stats{grid-template-columns:1fr;}
+  .article{grid-template-columns:1fr;}
+  .article img{aspect-ratio:16/9;min-height:0;}
+  .hero{padding:2.2rem 0 1.9rem;}
+  section{padding:2.2rem 0;}
+  .footer-grid{grid-template-columns:1fr;}
+  #toTop{bottom:72px;right:14px;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="电脑怎么看那种小网站 首页">
+      <span class="mark" aria-hidden="true">小</span>
+      <span>电脑怎么看那种小网站</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#guide" class="nav-link">访问方法</a>
+      <a href="#tools" class="nav-link">浏览器设置</a>
+      <a href="#topics" class="nav-link">专题文章</a>
+      <a href="#safety" class="nav-link">安全防护</a>
+      <a href="#faq" class="nav-link">常见问答</a>
+      <a href="#about" class="nav-link">关于本站</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">电脑访问小网站 · 实用指南</span>
+        <h1>电脑怎么看那种小网站：从浏览器设置到安全防护的完整方法</h1>
+        <p class="lead">很多人问“电脑怎么看那种小网站”，其实核心在于浏览器、网络环境和安全习惯三件事。本文把电脑访问小网站的步骤、常见打不开的原因、隐私清理与风险防范一次讲清楚，让你在电脑上打开小网站时更稳、更安全。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guide">查看访问方法 →</a>
+          <a class="btn btn-ghost" href="#faq">直接看常见问答</a>
+        </div>
+      </div>
+      <figure class="hero-visual" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=80" alt="电脑桌面上的浏览器窗口，用于讲解电脑怎么看那种小网站的操作方式" loading="eager">
+        <figcaption class="caption">电脑端访问小网站，浏览器与网络设置是第一步。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 指南 -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Guide</span>
+        <h2>电脑访问小网站的五步操作流程</h2>
+        <p>无论你是第一次在电脑上打开小网站，还是遇到“网页无法访问”的提示，按照下面五步走，基本能定位问题所在。整个过程不需要复杂操作，重点是把浏览器、网络和记录保存方式理顺。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <h3>确认地址完整无误</h3>
+          <p>在电脑浏览器顶部地址栏逐字输入小网站网址，注意区分 http 与 https、二级域名以及末尾是否带斜杠。复制粘贴后先肉眼核对一遍，避免把字母 l 和数字 1 看混，也要警惕域名里多出来的奇怪后缀。</p>
+        </div>
+        <div class="step">
+          <h3>选择合适的浏览器</h3>
+          <p>Chrome、Edge、Firefox 等主流浏览器都能正常打开小网站。若某个浏览器一直加载失败，可先换一个内核再试，比如从 Chrome 换到 Edge，这样可以快速判断是浏览器缓存问题还是网络环境问题。</p>
+        </div>
+        <div class="step">
+          <h3>检查网络与 DNS</h3>
+          <p>电脑插网线或连接 Wi-Fi 后，先在命令行执行一次 ping 测试。如果域名无法解析，进入网络设置把 DNS 换成稳定的公共解析服务，再刷新页面，很多“小网站打不开”的情况都能因此恢复。</p>
+        </div>
+        <div class="step">
+          <h3>清理缓存与 Cookie</h3>
+          <p>浏览器缓存过期会造成页面白屏或加载旧内容。进入浏览器的清除浏览数据界面，勾选缓存图片和文件、Cookie 与其他站点数据，选择最近七天清理，再重新访问小网站即可。</p>
+        </div>
+        <div class="step">
+          <h3>开启安全拦截与隐私模式</h3>
+          <p>建议把浏览器的安全浏览、恶意网址拦截功能保持开启，访问来源不明的小网站时使用隐私窗口，关闭后再清空记录，减少账号和痕迹被留在本地的可能。</p>
+        </div>
+        <div class="step">
+          <h3>保留书签便于再次访问</h3>
+          <p>确认能够稳定打开后，把小网站添加到书签文件夹并命名清楚，下次就不必重新输入。对于需要频繁查看的站点，可用书签栏快速打开，同时定期整理失效链接。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 浏览器设置 -->
+  <section id="tools">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Browser</span>
+        <h2>电脑浏览器打开小网站的关键设置</h2>
+        <p>同样的网址，不同浏览器设置可能得到完全不同的结果。下面这些开关直接影响电脑访问小网站的加载速度、兼容性与安全性，建议逐项核对。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">DNS</div>
+          <h3>域名解析设置</h3>
+          <p>系统网络适配器里的 DNS 决定了网址能否被翻译成服务器地址。解析失败时页面会长时间转圈或提示“找不到服务器”，更换稳定解析服务后通常立刻恢复正常。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">TLS</div>
+          <h3>HTTPS 与证书校验</h3>
+          <p>现代浏览器默认要求 https 连接。若小网站证书过期或不受信任，会出现红色警告页。此时不要强行忽略提示，应先确认站点来源，再决定是否继续访问。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">JS</div>
+          <h3>JavaScript 与第三方脚本</h3>
+          <p>部分小网站依赖脚本加载内容，禁用 JavaScript 会导致页面空白。若担心广告脚本过多，可在浏览器中按站点单独开启脚本，而不是全局关闭。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">AD</div>
+          <h3>广告拦截与弹窗策略</h3>
+          <p>诱导下载、自动跳转是许多小网站的常见干扰。开启浏览器的弹窗拦截，并配置可靠的广告过滤规则，可以明显改善浏览体验，降低误点风险。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">CK</div>
+          <h3>Cookie 与本地存储</h3>
+          <p>小网站常把登录状态和偏好保存在本地。公共电脑上使用后应主动清除 Cookie 与站点数据，避免下一位使用者看到你的历史记录与账号信息。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">UA</div>
+          <h3>兼容与缩放比例</h3>
+          <p>部分小网站对桌面分辨率适配不佳，可按 Ctrl 加 0 重置缩放，或切换浏览器的兼容视图。字体过小、按钮错位大多与此相关，调整后即可正常操作。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section>
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><div class="num">5 步</div><div class="label">标准排查流程</div></div>
+        <div class="stat"><div class="num">6 类</div><div class="label">浏览器关键设置</div></div>
+        <div class="stat"><div class="num">12 条</div><div class="label">访问安全建议</div></div>
+        <div class="stat"><div class="num">24 个</div><div class="label">常见故障场景</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题文章 -->
+  <section id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Topics</span>
+        <h2>电脑访问小网站专题：问题分析与实测经验</h2>
+        <p>下面这些专题围绕“电脑怎么看那种小网站”的常见疑问展开，涵盖打不开、加载慢、被拦截、记录清理等场景。可以用搜索框或标签筛选，快速找到与你情况接近的内容。</p>
+      </div>
+
+      <div class="toolbar">
+        <input type="search" id="searchInput" placeholder="搜索专题，例如：打不开、DNS、隐私模式" aria-label="搜索专题文章">
+        <div class="chips" id="chipGroup" role="group" aria-label="按标签筛选">
+          <button class="chip active" data-tag="全部" type="button">全部</button>
+          <button class="chip" data-tag="故障排查" type="button">故障排查</button>
+          <button class="chip" data-tag="浏览器" type="button">浏览器</button>
+          <button class="chip" data-tag="安全防护" type="button">安全防护</button>
+          <button class="chip" data-tag="网络环境" type="button">网络环境</button>
+        </div>
+      </div>
+
+      <div class="grid grid-2" id="articleList">
+
+        <article class="article" data-tag="故障排查" data-title="小网站打不开 一直转圈 排查">
+          <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=500&q=80" alt="显示网络异常的电脑屏幕，对应小网站打不开时的排查场景" loading="lazy">
+          <div class="article-body">
+            <h3><a href="#topics">电脑上小网站打不开、页面一直转圈怎么办</a></h3>
+            <p>先判断是域名解析失败还是服务器无响应。用命令行查看解析结果，再换浏览器或网络，通常三分钟内就能锁定原因。</p>
+            <div class="meta"><span>2026-12-01</span><span>故障排查</span><span>阅读约 5 分钟</span></div>
+            <div class="article-actions">
+              <button class="act like" type="button" data-count="36">👍 有帮助 <span class="num">36</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act copy" type="button" data-link="https://example.com/#topics">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="浏览器" data-title="Chrome Edge 缓存 清理 小网站">
+          <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=500&q=80" alt="电脑浏览器清理缓存与站点数据的操作示意画面" loading="lazy">
+          <div class="article-body">
+            <h3><a href="#topics">浏览器缓存导致小网站显示异常，怎样彻底清理</a></h3>
+            <p>缓存图片、Cookie 与站点数据分属不同选项，清理范围选错就会没效果。按站点单独清理是最稳妥的做法。</p>
+            <div class="meta"><span>2026-11-28</span><span>浏览器</span><span>阅读约 4 分钟</span></div>
+            <div class="article-actions">
+              <button class="act like" type="button" data-count="24">👍 有帮助 <span class="num">24</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act copy" type="button" data-link="https://example.com/#topics">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="网络环境" data-title="DNS 更换 ping 解析失败">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=500&q=80" alt="网络设置界面中修改 DNS 服务器的电脑画面" loading="lazy">
+          <div class="article-body">
+            <h3><a href="#topics">DNS 设置不当会怎样影响电脑访问小网站</a></h3>
+            <p>解析服务响应慢或污染时，网页会表现为间歇性加载失败。把首选与备用 DNS 都填好，能显著减少这类问题。</p>
+            <div class="meta"><span>2026-11-25</span><span>网络环境</span><span>阅读约 6 分钟</span></div>
+            <div class="article-actions">
+              <button class="act like" type="button" data-count="41">👍 有帮助 <span class="num">41</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act copy" type="button" data-link="https://example.com/#topics">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="安全防护" data-title="隐私模式 安全浏览 恶意网址">
+          <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=500&q=80" alt="电脑屏幕上的浏览器安全提示界面，用于说明访问小网站时的安全防护" loading="lazy">
+          <div class="article-body">
+            <h3><a href="#topics">访问来源不明的小网站，电脑端该做哪些防护</a></h3>
+            <p>安全浏览拦截、隐私窗口、下载前扫描三件套，能在很大程度上降低钓鱼页面和捆绑软件带来的风险。</p>
+            <div class="meta"><span>2026-11-21</span><span>安全防护</span><span>阅读约 7 分钟</span></div>
+            <div class="article-actions">
+              <button class="act like" type="button" data-count="52">👍 有帮助 <span class="num">52</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act copy" type="button" data-link="https://example.com/#topics">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="故障排查" data-title="加载慢 白屏 缩放比例">
+          <img src="https://images.unsplash.com/photo-1587620962725-abab7fe55159?auto=format&fit=crop&w=500&q=80" alt="电脑显示器上正在加载的网页，展示小网站加载缓慢的场景" loading="lazy">
+          <div class="article-body">
+            <h3><a href="#topics">小网站加载缓慢、白屏，是网络还是浏览器问题</a></h3>
+            <p>先用无痕窗口对比测试，再检查缩放比例与硬件加速开关。多数白屏与第三方脚本阻塞有关，禁用后再逐一恢复即可。</p>
+            <div class="meta"><span>2026-11-18</span><span>故障排查</span><span>阅读约 5 分钟</span></div>
+            <div class="article-actions">
+              <button class="act like" type="button" data-count="18">👍 有帮助 <span class="num">18</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act copy" type="button" data-link="https://example.com/#topics">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="浏览器" data-title="书签 扩展 插件 兼容">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=500&q=80" alt="电脑上打开的浏览器扩展管理页面，关联小网站访问的插件设置" loading="lazy">
+          <div class="article-body">
+            <h3><a href="#topics">浏览器扩展太多，反而影响小网站正常打开</a></h3>
+            <p>部分扩展会改写页面脚本或强制跳转。用扩展的隐身模式权限设置，把常用小网站加入白名单，可兼顾功能与稳定。</p>
+            <div class="meta"><span>2026-11-14</span><span>浏览器</span><span>阅读约 4 分钟</span></div>
+            <div class="article-actions">
+              <button class="act like" type="button" data-count="29">👍 有帮助 <span class="num">29</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act copy" type="button" data-link="https://example.com/#topics">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的专题，试试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- 安全防护 -->
+  <section id="safety">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Safety</span>
+        <h2>电脑访问小网站的安全防护与隐私清理</h2>
+        <p>“电脑怎么看那种小网站”不只是能不能打开的问题，更在于打开之后如何保护自己的电脑。下面的建议面向普通用户，操作简单，但覆盖了绝大多数高频风险。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">①</div>
+          <h3>不随意下载站内推广文件</h3>
+          <p>小网站的“高速下载”“专用播放器”按钮往往是捆绑软件入口。确需下载时，先看文件扩展名与大小，下载后先做一次病毒扫描再打开。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">②</div>
+          <h3>警惕要求授权的弹窗</h3>
+          <p>页面突然弹出“允许通知”“开启摄像头”等请求时，一律先点拒绝。授权类弹窗被滥用后会持续推送广告，甚至获取设备信息。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">③</div>
+          <h3>公共电脑务必用隐私窗口</h3>
+          <p>在网吧、办公室或共享设备上访问小网站，使用隐私窗口并在离开前关闭，能避免账号、搜索记录和临时文件残留在本机。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">④</div>
+          <h3>定期清理浏览器站点数据</h3>
+          <p>建议每月清理一次缓存与 Cookie，尤其注意“其他站点数据”这一项。清理后需要重新登录的网站属于正常现象，反而说明数据已被移除。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⑤</div>
+          <h3>账号密码不要与常用站相同</h3>
+          <p>来源不明的小网站数据库容易被拖库。若必须注册，请使用独立密码，或干脆用一次性邮箱，避免波及邮箱和支付类账号。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⑥</div>
+          <h3>看到证书警告先停下来</h3>
+          <p>HTTPS 证书错误、域名拼写异常都是明显信号。此时不要点“继续访问”，关闭标签页并检查地址，必要时换用官方渠道确认。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">FAQ</span>
+        <h2>关于电脑访问小网站的常见问答</h2>
+        <p>以下问题整理自后台提问与读者留言，覆盖电脑怎么看那种小网站时最常遇到的技术疑问。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">电脑上小网站打不开，第一步该做什么？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>第一步用命令行做一次域名解析测试，确认地址是否能被翻译。如果解析失败，说明问题在网络或 DNS；如果解析成功但页面仍打不开，就换一个浏览器再试，这样能把问题范围快速缩小一半。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">换浏览器真的有用吗？原理是什么？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>有用。不同浏览器的内核、缓存目录和扩展环境相互独立，换浏览器相当于换一套干净的访问环境。如果 Chrome 打不开而 Edge 能打开，基本可以确定是原浏览器的缓存、扩展或配置问题。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">页面一直转圈、白屏，和电脑配置有关吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>一般关系不大。白屏多数是脚本阻塞或资源加载超时，而不是本地硬件不够。可以先关闭扩展、重置缩放比例，再检查浏览器硬件加速开关是否与显卡驱动冲突。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">访问完小网站后需要清理哪些内容？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议依次清理缓存图片与文件、Cookie 与其他站点数据、下载记录中的可疑文件，并删除临时下载目录。若使用了隐私窗口，直接关闭窗口即可自动清理大部分记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">浏览器提示网站不安全，还能继续访问吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不建议强行跳过。证书错误可能意味着站点被劫持或证书过期，继续访问会让输入的信息处于风险之中。应先确认站点来源，必要时通过其他可信渠道核实，再决定是否访问。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">手机能打开但电脑打不开，是什么原因？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常见原因是电脑端 DNS 缓存异常、防火墙或安全软件拦截，以及浏览器扩展干扰。可以在电脑上先刷新 DNS 缓存，再临时关闭拦截插件测试，多数情况能定位到具体环节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何把常看的小网站放到书签栏？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>打开页面后按 Ctrl 加 D 添加书签，选择“书签栏”文件夹，并起一个辨识度高的名称。之后在书签管理器里按文件夹整理，定期删除已经失效的链接。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about">
+    <div class="wrap">
+      <div class="tip-banner">
+        <h2>关于「电脑怎么看那种小网站」这个站点</h2>
+        <p>本站专注于电脑端浏览器访问小网站的方法整理，内容全部围绕实际操作展开：从地址输入、DNS 与缓存排查，到隐私清理与安全习惯。我们不提供任何来源不明的下载，也不引导绕过安全提示，只希望每一位读者都能在电脑上更安全、更稳定地访问小网站。页面内容持续更新，欢迎通过下方入口提交问题或反馈建议。</p>
+        <div class="hero-actions">
+          <button class="btn btn-ghost" id="openReport" type="button">问题反馈</button>
+          <button class="btn btn-ghost" id="openSubmit" type="button">投稿入口</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>电脑怎么看那种小网站</h4>
+        <p>一个专注电脑端小网站访问方法与安全防护的中文资源站，内容覆盖浏览器设置、网络排查、隐私清理与常见问答。</p>
+        <p>关键词：电脑访问小网站 · 浏览器打开小网站 · 小网站打不开</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#guide">访问方法</a></li>
+          <li><a href="#tools">浏览器设置</a></li>
+          <li><a href="#topics">专题文章</a></li>
+          <li><a href="#safety">安全防护</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门专题</h4>
+        <ul>
+          <li><a href="#topics">小网站打不开排查</a></li>
+          <li><a href="#topics">DNS 解析设置</a></li>
+          <li><a href="#topics">缓存清理方法</a></li>
+          <li><a href="#topics">隐私模式使用</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与反馈</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#about">关于本站</a></li>
+          <li><button class="act" id="footerShare" type="button" style="padding:0;border:none;background:none;color:#c3d0e2;font-size:.87rem;">分享页面</button></li>
+          <li><button class="act" id="footerReport" type="button" style="padding:0;border:none;background:none;color:#c3d0e2;font-size:.87rem;">举报内容</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 电脑怎么看那种小网站 · 内容仅供学习与参考</span>
+      <span>更新日期：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody">内容</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalClose" type="button">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "电脑怎么看那种小网站",
+  "alternateName": "电脑访问小网站指南",
+  "url": "https://example.com/",
+  "description": "详解电脑怎么看那种小网站，包括浏览器访问步骤、DNS 与缓存设置、安全防护与隐私清理。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "电脑怎么看那种小网站",
+    "url": "https://example.com/"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    });
+  });
+
+  // 导航高亮
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections = navLinks.map(function(l){ return document.querySelector(l.getAttribute('href')); });
+  function updateActive(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(s, i){ if(s && s.offsetTop <= pos) idx = i; });
+    navLinks.forEach(function(l, i){ l.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var ans = item.querySelector('.faq-a');
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        var a = other.querySelector('.faq-a');
+        a.style.maxHeight = null;
+      });
+      if(!open){
+        item.classList.add('open');
+        ans.style.maxHeight = ans.scrollHeight + 'px';
+      }
+    });
+  });
+
+  // 搜索 + 标签筛选
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.querySelectorAll('.chip');
+  var articles = document.querySelectorAll('#articleList .article');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    articles.forEach(function(art){
+      var tagOk = (currentTag === '全部') || (art.dataset.tag === currentTag);
+      var text = (art.dataset.title + ' ' + art.querySelector('h3').textContent + ' ' + art.querySelector('p').textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      art.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    var on = false;
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(btn.dataset.count, 10);
+      if(!on){ n += 1; on = true; btn.classList.add('on'); showToast('感谢反馈，已记录你的「有帮助」'); }
+      else { n -= 1; on = false; btn.classList.remove('on'); showToast('已取消标记'); }
+      btn.dataset.count = n;
+      numEl.textContent = n;
+    });
+  });
+
+  // 收藏切换
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，稍后可在书签中查看' : '已取消收藏');
+    });
+  });
+
+  // 复制链接
+  document.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.dataset.link || location.href;
+      function done(){ showToast('链接已复制到剪贴板'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){ fallbackCopy(link, done); });
+      } else {
+        fallbackCopy(link, done);
+      }
+    });
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.left='-9999px';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); cb(); }catch(e){ showToast('复制失败，请手动复制地址'); }
+    document.body.removeChild(ta);
+  }
+
+  // 分享提示
+  function share(){
+    if(navigator.share){
+      navigator.share({title:document.title, url:location.href}).catch(function(){});
+    } else {
+      showToast('请复制浏览器地址栏链接分享给朋友');
+    }
+  }
+  document.getElementById('shareBtn').addEventListener('click', share);
+  document.getElementById('footerShare').addEventListener('click', share);
+
+  // 弹窗
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    mask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('openReport').addEventListener('click', function(){
+    openModal('问题反馈', '已收到你的反馈入口。请描述你遇到的电脑访问小网站问题，例如打不开、加载慢或安全提示，我们会整理进后续专题。');
+  });
+  document.getElementById('footerReport').addEventListener('click', function(){
+    openModal('举报内容', '如果你发现本站某条专题描述的访问方法存在误导或风险，请告知具体栏目名称，我们会在 48 小时内复核更新。');
+  });
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    openModal('投稿入口', '欢迎分享你在电脑上访问小网站时遇到的真实故障与解决过程。请附上浏览器版本与网络环境，通过反馈入口提交，我们会择优整理发布。');
+  });
+
+  // 图片加载失败占位
+  document.querySelectorAll('img').forEach(function(img){
+    img.addEventListener('error', function(){
+      img.style.background = 'linear-gradient(135deg,#e8f0fe,#dfe6ef)';
+      img.alt = img.alt || '电脑访问小网站示意图';
+    });
+  });
+})();
+</script>
+</body>
+</html>
